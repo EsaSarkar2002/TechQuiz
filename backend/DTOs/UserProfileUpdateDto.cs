@@ -1,0 +1,8 @@
+namespace TechQuiz.API.DTOs
+{
+    public class UserProfileUpdateDto
+    {
+        public string Username { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+    }
+}

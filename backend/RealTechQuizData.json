@@ -1,0 +1,388 @@
+{
+    "levels": [
+        {
+            "name": "Beginner",
+            "categories": [
+                {
+                    "name": "C# Basics",
+                    "quizzes": [
+                        {
+                            "title": "Variables and Data Types",
+                            "description": "Test your knowledge of basic C# data types.",
+                            "questions": [
+                                {
+                                    "text": "Which of the following is a value type in C#?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "int",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "string",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "class",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "interface",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "What is the correct syntax to output 'Hello World' in a C# console application?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "Console.WriteLine('Hello World');",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "print('Hello World');",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "System.out.println('Hello World');",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "echo 'Hello World';",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "Which keyword is used to declare a constant variable?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "const",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "readonly",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "static",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "final",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "title": "Control Flow",
+                            "description": "If statements, loops, and switches.",
+                            "questions": [
+                                {
+                                    "text": "Which loop is guaranteed to execute at least once?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "do-while loop",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "while loop",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "for loop",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "foreach loop",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "Which statement is used to stop a loop entirely?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "break",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "continue",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "stop",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "exit",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "SQL Server Fundamentals",
+                    "quizzes": [
+                        {
+                            "title": "Basic Queries",
+                            "description": "SELECT, WHERE, and basic filtering.",
+                            "questions": [
+                                {
+                                    "text": "Which SQL statement is used to extract data from a database?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "SELECT",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "EXTRACT",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "GET",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "PULL",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "How do you select all columns from a table named 'Users'?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "SELECT * FROM Users",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "SELECT [all] FROM Users",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "SELECT Users",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "GET * FROM Users",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Intermediate",
+            "categories": [
+                {
+                    "name": "Object-Oriented Programming (OOP)",
+                    "quizzes": [
+                        {
+                            "title": "Classes and Inheritance",
+                            "description": "Deep dive into C# OOP concepts.",
+                            "questions": [
+                                {
+                                    "text": "Which keyword prevents a class from being inherited?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "sealed",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "static",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "private",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "abstract",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "Does C# support multiple inheritance for classes?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "No, but it supports multiple interface implementation",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "Yes, using the ':' operator",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Yes, using the 'extends' keyword",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "No, neither classes nor interfaces support it",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "What is encapsulation?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "Hiding internal state and requiring all interaction to be performed through an object's methods",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "A class inheriting from multiple base classes",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Methods with the same name but different parameters",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Converting a value type to a reference type",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Entity Framework Core",
+                    "quizzes": [
+                        {
+                            "title": "EF Core Basics",
+                            "description": "DbSets, DbContext, and Migrations.",
+                            "questions": [
+                                {
+                                    "text": "Which class is the primary class for interacting with the database in EF Core?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "DbContext",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "DbSet",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "DbConnection",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "SqlManager",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "Which command is used to apply EF Core migrations to the database in the Package Manager Console?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "Update-Database",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "Apply-Migration",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Add-Migration",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Push-Database",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Expert",
+            "categories": [
+                {
+                    "name": "ASP.NET Core Web API",
+                    "quizzes": [
+                        {
+                            "title": "Advanced API Concepts",
+                            "description": "Middleware, Dependency Injection, and Security.",
+                            "questions": [
+                                {
+                                    "text": "Which interface is used to register scoped services in the DI container?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "IServiceCollection",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "IServiceProvider",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "IApplicationBuilder",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "IDependencyResolver",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                },
+                                {
+                                    "text": "In ASP.NET Core Middleware, what delegate is used to pass execution to the next middleware in the pipeline?",
+                                    "isMultipleAnswer": false,
+                                    "options": [
+                                        {
+                                            "text": "RequestDelegate (next)",
+                                            "isCorrect": true
+                                        },
+                                        {
+                                            "text": "ActionDelegate",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "Func<Task>",
+                                            "isCorrect": false
+                                        },
+                                        {
+                                            "text": "MiddlewareNext",
+                                            "isCorrect": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
